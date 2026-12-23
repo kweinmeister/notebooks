@@ -33,6 +33,7 @@ jobs:
         with:
           version: "latest"
           enable-cache: true
+          cache-python: true
 
       - name: Set up Python
         run: uv python install
